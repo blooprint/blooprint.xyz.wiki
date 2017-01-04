@@ -15,7 +15,7 @@ ____________________
 
 #HOW IT WORKS
 
-##You draw, then stamp the change.
+##You draw, then [stamp the change](https://github.com/blooprint/blooprint-api).
 
 Your stamp is your publication.  It's the affirmation that you've created something or changed something.  You've made an edit.  You've created an alternate route of action.  Now, **is your team on board**?
 
