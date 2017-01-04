@@ -1,0 +1,1 @@
+1. Users must have access to Blooprint for only the cost of a single whiteboard marker.
