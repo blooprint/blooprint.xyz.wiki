@@ -16,4 +16,12 @@ Purpose: instantaneous lamp toggle/reverse flash on whiteboard for camera captur
 
 Whiteboard on tabletop face upward. Project image on whiteboard from above estimated 3ft from whiteboard surface. Recommend surround/back-lighting for whiteboard visibility for capture. Of course, assembly orientation is preferential. This project started with literal blueprinting in mind, so the face-up orientation is to cater to traditional engineering teams. Camera and projector remain untouched by user at all times.
 
-I'm not interested in personal handheld devices.  I don't see any handheld device with a screen able to retain the full authenticity of a designer's personal work.  Blooprint.xyz is a tool for the individual who generates their best content on paper and would benefit most by it retaining a value of its worth and having the power of networking to distribute its use, whatever the designed content may be.  Bear with me, Model 1's prototype is a whole workstation, but there's plenty of room for increasing hardware beauty.
+Bear with me, Model 1's prototype is a whole workstation, but there's plenty of room for increasing hardware beauty.
+
+Hardware orientation doesn't require the whiteboard to be face up from a tabletop surface.  A wall-oriented whiteboard will work just as well.
+
+###Future considerations:
+
+The blooprint camera could be personal handheld cameras.  This would require the [Blooprint-API](https://github.com/blooprint/blooprint-api) `calibration` event to run every camera capture instead of once proceeding a string of `bloop/erase` captures.  **We then wouldn't have to worry about a dedicated [camera capture application](https://github.com/blooprint/blooprint-camera) considering the focus of the camera would absolutely be different from capture to capture**.
+
+We could also run the API `calibration` even at each `bloop/erase` event even for the stationary camera to entirely eliminate the need for a dedicated camera application that eliminates autofocus.
