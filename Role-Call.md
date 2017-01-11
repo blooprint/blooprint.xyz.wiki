@@ -3,7 +3,7 @@
 ___________________________________
 
 ##see current issues of the entire blooprint spectrum
-- [blooprint.xyz](https://github.com/blooprint/blooprint.xyz/issues)
+- [blooprint](https://github.com/blooprint/blooprint/issues)
 - [blooprint-api](https://github.com/blooprint/blooprint-api/issues)
 - [blooprint-camera](https://github.com/blooprint/blooprint-camera)
 

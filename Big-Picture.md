@@ -6,7 +6,7 @@ We like to think that a human is just as capable as a computer.  The fact is, th
 
 ##Back to the **drawing board**
 
-Blooprint.xyz is a handwriting design platform giving the user total control over the use and interactivity of their own work.  It serves as an **origins mediator** (see **[version control](https://en.wikipedia.org/wiki/Version_control)**) of generated designs, handwriting, and added text.  Specifically, Blooprint is in the business of maintaining what is right and what isn't.
+Blooprint is a handwriting design platform giving the user total control over the use and interactivity of their own work.  It serves as an **origins mediator** (see **[version control](https://en.wikipedia.org/wiki/Version_control)**) of generated designs, handwriting, and added text.  Specifically, Blooprint is in the business of maintaining what is right and what isn't.
 
 #concept structure per case
 
