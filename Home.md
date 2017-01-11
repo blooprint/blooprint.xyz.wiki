@@ -23,7 +23,7 @@ In order to build a version control system for freehand design, we needed a way 
 
 ###When you get around to it...[here's a helpful 20 minute video](https://www.youtube.com/watch?v=CEN4XNth61o)
 
-####If you're a software engineer, imagine the world having [Git](https://git-scm.com/) for everything ever written on a [whiteboard](https://github.com/blooprint/blooprint/wiki/Required-Hardware) in articulate detail.  If you need some real work experience - **[join our mission](https://github.com/blooprint/blooprint)**.  You know how they say 'when opportunity comes a knockin'? - well ...
+####If you're a software engineer, imagine the world having a [version control](https://en.wikipedia.org/wiki/Version_control) system for everything ever written on a [whiteboard](https://github.com/blooprint/blooprint/wiki/Required-Hardware) in articulate detail.  If you need some real work experience - **[join our mission](https://github.com/blooprint/blooprint)**.  You know how they say 'when opportunity comes a knockin'? - well ...
 
 ###At least **get the [word](https://www.facebook.com/blooprintxyz/) [out](https://twitter.com/blooprint_xyz) [for us](https://www.linkedin.com/)**.
 
