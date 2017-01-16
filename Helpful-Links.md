@@ -43,12 +43,12 @@ ________________________
 
 #Camera
 
-##React-Native [shell control](https://facebook.github.io/react-native/docs/running-on-device.html)
-
 ##[ADB](https://developer.android.com/studio/command-line/adb.html) - android debug bridge
 
-###[adbkit](https://github.com/openstf/adbkit) - starting point, at least
+[How to install](http://www.howtogeek.com/125769/how-to-install-and-use-abd-the-android-debug-bridge-utility/)
+ADB control is a temporary solution until a dedicated camera application is built with React-Native for remote control with the main application.
 
+##React-Native [shell control](https://facebook.github.io/react-native/docs/running-on-device.html)
 ________________________
 
 ##misc.
