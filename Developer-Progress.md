@@ -1,6 +1,8 @@
-#See our [Role Call](https://github.com/blooprint/blooprint/wiki/Role-Call) page!
+##Here's a list in no particular order of some [current/next steps] to be taken.  Feel free to dig through the source code and hop on board
 
-#Please join [our organization](https://github.com/blooprint)
+The **redux** state needs to be persisted to storage for obvious reasons - applications tend to be closed and reopened from time to time.  Instead of a database like MongoDB or RethinkDB, **[redux-store]()** looks promising to cover this functionality.
+
+###See our [Role Call](https://github.com/blooprint/blooprint/wiki/Role-Call) page!
 
 The Blooprint-API is in [production](https://github.com/blooprint/blooprint-api/releases) and is waiting upon a production release of [blooprint](https://github.com/blooprint/blooprint) to supply it to the user.
 __________________________________
