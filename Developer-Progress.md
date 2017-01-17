@@ -1,6 +1,6 @@
 ##Here's a list in no particular order of some [current/next steps] to be taken.  Feel free to dig through the source code and hop on board
 
-The **redux** state needs to be persisted to storage for obvious reasons - applications tend to be closed and reopened from time to time.  Instead of a database like MongoDB or RethinkDB, **[redux-store]()** looks promising to cover this functionality.
+The **redux** state needs to be persisted to storage for obvious reasons - applications tend to be closed and reopened from time to time.  Instead of a database like MongoDB or RethinkDB, **[redux-store](https://github.com/rt2zz/redux-persist)** looks promising to cover this functionality.
 
 ###See our [Role Call](https://github.com/blooprint/blooprint/wiki/Role-Call) page!
 
