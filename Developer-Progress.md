@@ -1,6 +1,7 @@
 ##Here's a list in no particular order of some [current/next steps] to be taken.  Feel free to dig through the source code and hop on board
 
-The **redux** state needs to be persisted to storage for obvious reasons - applications tend to be closed and reopened from time to time.  Instead of a database like MongoDB or RethinkDB, **[redux-store](https://github.com/rt2zz/redux-persist)** looks promising to cover this functionality.
+- The [API](https://github.com/blooprint/blooprint-api) is currently being tested for running with the UI. I'm getting a hang of tinkering with the whole JAR ... manifest ... yadda yadda.  Anyone have preferred methods to do this integration?
+- The **redux** state needs to be persisted to storage for obvious reasons - applications tend to be closed and reopened from time to time.  Instead of a database like MongoDB or RethinkDB, **[redux-store](https://github.com/rt2zz/redux-persist)** looks promising to cover this functionality.
 
 ###See our [Role Call](https://github.com/blooprint/blooprint/wiki/Role-Call) page!
 
