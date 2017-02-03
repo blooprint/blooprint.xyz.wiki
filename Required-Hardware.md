@@ -19,9 +19,3 @@ Whiteboard on tabletop face upward. Project image on whiteboard from above estim
 Bear with me, Model 1's prototype is a whole workstation, but there's plenty of room for increasing hardware beauty.
 
 Hardware orientation doesn't require the whiteboard to be face up from a tabletop surface.  A wall-oriented whiteboard will work just as well.
-
-###Future considerations:
-
-The blooprint camera could be personal handheld cameras.  This would require the [Blooprint-API](https://github.com/blooprint/blooprint-api) `calibration` event to run every camera capture instead of once proceeding a string of `bloop/erase` captures.  **We then wouldn't have to worry about a dedicated [camera capture application](https://github.com/blooprint/blooprint-camera) considering the focus of the camera would absolutely be different from capture to capture**.
-
-We could also run the API `calibration` even at each `bloop/erase` event even for the stationary camera to entirely eliminate the need for a dedicated camera application that eliminates autofocus.
