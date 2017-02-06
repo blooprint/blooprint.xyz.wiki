@@ -2,7 +2,9 @@
 
 ##we're building a whiteboard internet platform
 
-[![not working - better media to come anyways](http://img.youtube.com/vi/SEPhNOZu0PQ/0.jpg)](http://www.youtube.com/watch?v=SEPhNOZu0PQ)
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=SEPhNOZu0PQ
+" target="_blank"><img src="http://img.youtube.com/vi/SEPhNOZu0PQ/0.jpg"
+alt="IMAGE ALT TEXT HERE" width="640" height="360" border="10" /></a>
 
 ####We're an attempt to reformat a low level form of interaction we have with one another.  We're like [Cave Wall 2.0](https://www.google.com/search?q=cave+wall+history+drawings&espv=2&rlz=1C5CHFA_enUS715US715&biw=1280&bih=726&tbm=isch&source=lnt&tbs=sur:fmc&sa=X&ved=0ahUKEwi6_Zf-vfLPAhUFKiYKHSBYClYQpwUIFg&dpr=2#imgrc=fSbiQB5yHiSeMM%3A).
 
