@@ -2,6 +2,7 @@
 
 ##we're building a whiteboard internet platform
 
+####sneak peek video:
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=SEPhNOZu0PQ
 " target="_blank"><img src="http://img.youtube.com/vi/SEPhNOZu0PQ/0.jpg"
 alt="IMAGE ALT TEXT HERE" width="640" height="360" border="10" /></a>
