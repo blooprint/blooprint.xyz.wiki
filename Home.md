@@ -38,7 +38,7 @@ Blooprint started as an alternative method of communication for structural engin
 
 ____________________
 
-###"can't we already do that with our smartphones?"
+###"can't we already do this with our smart technology?"
 ____________________
 
 Well, the cost of every smart[device] is a lot of money just to be able to access a standard documentation system.  What if all you had to do to access this technology was **buy a marker**?  Hello, next-century public libraries -> education -> **it's time to get creative**!
@@ -46,6 +46,14 @@ Well, the cost of every smart[device] is a lot of money just to be able to acces
 We want global interaction -> it's not like there's different types of freehand design.  It's not like a problem in a mathematics classroom is to be solved any differently than a problem with the theory behind a particle accelerator.  The information of the problem doesn't change, only its **approachability**.
 
 Time to think bigger, back up and pick up a utility without autocorrect in it.  Autocorrect can be sprinkled in later, but at first you can't fix what isn't broken.  Authenticity and articulation of designer work is not broken and should be valued at first draw.  It's likely you'd pick up a pencil or pen, considering it's the most analog as you can get.  We use a **[whiteboard marker](https://github.com/blooprint/blooprint/wiki/Required-Hardware)** simply as a way to make writing and erasing as fast as possible with our system.  Measuring iterative **attempts and failures** along the way through any problem proves that individual's true value to the overhead operation taking place. -> what is **[version-control](https://en.wikipedia.org/wiki/Version_control)**?
+
+###...and, **why** does it matter here?
+
+We like to think that a human is just as capable as a computer.  The fact is, this just isn't true.  We're not good enough to precisely construct large tasks individually.  The argument remains, **however**, that the intuition of a human is much more valuable than the speed and precision of a computer.  Without getting into the details about how a computer can actually perform [more intuitively than a human](https://www.youtube.com/watch?v=bD31mQLuf8A), I'm going to leave this point with -> Humans, when collectively working together, are able to perform equally significant complex tasks as a computer, such as putting a human on the moon, building a skyscraper, etc.  Computers obviously help crunch redundant processes along the way, but before any complex task can be achieved, all those involved are undoubtedly going back to the drawing board, **literally**.  
+
+##Back to the **drawing board**
+
+Blooprint is a handwriting design platform giving the user total control over the use and interactivity of their own work.  It serves as an **origins mediator** (see **[version control](https://en.wikipedia.org/wiki/Version_control)**) of generated designs, handwriting, and added text.  Specifically, Blooprint is in the business of maintaining what is right and what isn't.
 
 ##Take a look at our **[long-term goals](https://github.com/blooprint/blooprint/wiki/Goals)**.
 
