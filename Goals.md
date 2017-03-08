@@ -1,16 +1,16 @@
 #Internet
 
-To set the standard of intellectual collaboration methods.
+To offer new standard intellectual collaboration method
 
-To offer a new platform for living design documentation.
+To offer new platform for living design documentation
 
-To enable open source collaboration across all industry – not just computer software collaboration.
+To enable further open sourced collaboration across all industry – not just computer software collaboration
 
 #Education
 
-To set standard execution of freely accessible public education.
+To set standard execution of freely accessible public education
 
-To significantly drive down the cost of education and to reformat national budget requirements.
+To significantly drive down the cost of education and to reformat national budget requirements
 
 #Economy
 
