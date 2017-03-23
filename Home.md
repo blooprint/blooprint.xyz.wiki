@@ -7,9 +7,9 @@
 " target="_blank"><img src="http://img.youtube.com/vi/SEPhNOZu0PQ/0.jpg"
 alt="IMAGE ALT TEXT HERE" width="400" height="250" border="10" /></a>
 
-####We're an attempt to reformat a low level form of interaction we have with one another.  We're like [Cave Wall 2.0](https://www.google.com/search?espv=2&rlz=1C5CHFA_enUS715US715&biw=1280&bih=726&tbs=sur%3Afmc&tbm=isch&sa=1&q=cave+wall+drawings&oq=cave+wall+drawings&gs_l=img.3..35i39k1j0i8i7i30k1l2.8730.9965.0.10024.3.2.1.0.0.0.86.155.2.2.0....0...1c.1.64.img..0.3.156...0i7i30k1.OGMeZkWvEkE).
+#### We're an attempt to reformat a low level form of interaction we have with one another.  We're like [Cave Wall 2.0](https://www.google.com/search?espv=2&rlz=1C5CHFA_enUS715US715&biw=1280&bih=726&tbs=sur%3Afmc&tbm=isch&sa=1&q=cave+wall+drawings&oq=cave+wall+drawings&gs_l=img.3..35i39k1j0i8i7i30k1l2.8730.9965.0.10024.3.2.1.0.0.0.86.155.2.2.0....0...1c.1.64.img..0.3.156...0i7i30k1.OGMeZkWvEkE).
 
-##First Principle
+## First Principle
 
 All complex problems involving multiple people are unanimously better solved by **drawing them out**, over and over until they just work.
 ____________________
@@ -40,7 +40,7 @@ We want global interaction -> it's not like there's different types of freehand 
 
 Time to think bigger, back up and pick up a utility without autocorrect in it.  Autocorrect can be sprinkled in later, but at first you can't fix what isn't broken.  Authenticity and articulation of designer work is not broken and should be valued at first draw.  It's likely you'd pick up a pencil or pen, considering it's the most analog as you can get.  We use a **[whiteboard marker](https://github.com/blooprint/blooprint/wiki/Required-Hardware)** simply as a way to make writing and erasing as fast as possible with our system.  Measuring iterative **attempts and failures** along the way through any problem proves that individual's true value to the overhead operation taking place. -> what is **[version-control](https://en.wikipedia.org/wiki/Version_control)**?
 
-### ""...and, why does it matter here?""
+### ...and, why does it matter here?"
 
 We like to think that a human is just as capable as a computer.  The fact is, this just isn't true.  We're not good enough to precisely construct large tasks individually.  The argument remains, **however**, that the intuition of a human is much more valuable than the speed and precision of a computer.  Without getting into the details about how a computer can actually perform [more intuitively than a human](https://www.youtube.com/watch?v=bD31mQLuf8A), I'm going to leave this point with -> Humans, when collectively working together, are able to perform equally significant complex tasks as a computer, such as putting a human on the moon, building a skyscraper, etc.  Computers obviously help crunch redundant processes along the way, but before any complex task can be achieved, all those involved are undoubtedly going back to the drawing board, **literally**.  
 
