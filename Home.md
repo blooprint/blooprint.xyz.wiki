@@ -30,7 +30,7 @@ In order to build a version control system for freehand design, we needed a way 
 
 If you're a software engineer, imagine the world having a [version control](https://en.wikipedia.org/wiki/Version_control) system for everything ever written on a [whiteboard](https://github.com/blooprint/blooprint/wiki/Required-Hardware) in articulate detail.
 
-Blooprint started as an alternative method of communication for structural engineering **sketch designs and calculations**.  Its purpose is aimed toward closing the communication gap between a project/task originator and any contractors who become a part of the operation/solution.
+Blooprint started as an alternative method of communication for structural engineering sketch designs and calculations.  **Its purpose is** aimed toward closing the communication gap between a project/task originator and any contractors who become a part of the operation/solution.
 
 ### "can't we already do this with our smart technology?"
 
